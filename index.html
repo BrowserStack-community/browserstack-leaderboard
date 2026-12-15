@@ -1372,7 +1372,7 @@ function gasCall(params,onSuccess,onError){var cb='_cb_'+Date.now()+'_'+Math.ran
 /* Auth UI */
 function togglePwVisibility(){var inp=document.getElementById('pw-input');var on=document.getElementById('eye-icon'),off=document.getElementById('eye-off-icon');if(inp.type==='password'){inp.type='text';on.style.display='none';off.style.display='block';}else{inp.type='password';on.style.display='block';off.style.display='none';}}
 function setPwLoading(v){var btn=document.getElementById('pw-btn'),inp=document.getElementById('pw-input');btn.disabled=v;inp.disabled=v;document.getElementById('pw-spinner').style.display=v?'block':'none';document.getElementById('pw-btn-text').textContent=v?'Verifying…':'Access Portal';}
-var POPUP_ENABLED = true; // ← change to true to show the popup, false to hide it
+var POPUP_ENABLED = false; // ← change to true to show the popup, false to hide it
 function showPopupIfNeeded(){
   if(!POPUP_ENABLED)return;
   var ep=document.getElementById('event-popup');
